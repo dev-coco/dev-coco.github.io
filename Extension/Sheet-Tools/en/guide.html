@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sheet Tools — Spreadsheet Tools</title>
+  <meta name="description" content="A versatile Google Sheets toolkit." />
+  <meta name="keywords" content="Raz1ner, Sheet Tools, Google Sheet" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="author" content="Raz1ner" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <meta property="og:image" content="https://raz1ner.com/Extension/Sheet-Tools/Sheet-Tools.png" />
+  <meta name="description" content="A versatile Google Sheets toolkit." />
+  <link rel="canonical" href="https://raz1ner.com/Extension/Sheet-Tools/en/" />
+  <meta property="og:title" content="Sheet Tools — Spreadsheet Tools" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://raz1ner.com/Extension/Sheet-Tools/en/" />
+  <meta property="og:description" content="A versatile Google Sheets toolkit." />
+  <meta name="twitter:title" content="Sheet Tools — Spreadsheet Tools" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://raz1ner.com/Extension/Sheet-Tools/Sheet-Tools.png" />
+  <meta name="twitter:description" content="A versatile Google Sheets toolkit." />
+  <link rel="stylesheet" href="../styles.css" />
+  <script data-ad-client="ca-pub-6960947409660270" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+  <script async src="https://fundingchoicesmessages.google.com/i/pub-6960947409660270?ers=1" nonce="3szuJwRueku-LVJlmdoLew"></script><script nonce="3szuJwRueku-LVJlmdoLew">(function() {function signalGooglefcPresent() {if (!window.frames['googlefcPresent']) {if (document.body) {const iframe = document.createElement('iframe'); iframe.style = 'width: 0; height: 0; border: none; z-index: -1000; left: -1000px; top: -1000px;'; iframe.style.display = 'none'; iframe.name = 'googlefcPresent'; document.body.appendChild(iframe);} else {setTimeout(signalGooglefcPresent, 0);}}}signalGooglefcPresent();})();</script>
+  <script>(function(){
+   'use strict';var aa=function(a){var b=0;return function(){return b<a.length?{done:!1,value:a[b++]}:{done:!0}}},ba="function"==typeof Object.create?Object.create:function(a){var b=function(){};b.prototype=a;return new b},k;if("function"==typeof Object.setPrototypeOf)k=Object.setPrototypeOf;else{var m;a:{var ca={a:!0},n={};try{n.__proto__=ca;m=n.a;break a}catch(a){}m=!1}k=m?function(a,b){a.__proto__=b;if(a.__proto__!==b)throw new TypeError(a+" is not extensible");return a}:null}
+   var p=k,q=function(a,b){a.prototype=ba(b.prototype);a.prototype.constructor=a;if(p)p(a,b);else for(var c in b)if("prototype"!=c)if(Object.defineProperties){var d=Object.getOwnPropertyDescriptor(b,c);d&&Object.defineProperty(a,c,d)}else a[c]=b[c];a.v=b.prototype},r=this||self,da=function(){},t=function(a){return a};var u;var w=function(a,b){this.g=b===v?a:""};w.prototype.toString=function(){return this.g+""};var v={},x=function(a){if(void 0===u){var b=null;var c=r.trustedTypes;if(c&&c.createPolicy){try{b=c.createPolicy("goog#html",{createHTML:t,createScript:t,createScriptURL:t})}catch(d){r.console&&r.console.error(d.message)}u=b}else u=b}a=(b=u)?b.createScriptURL(a):a;return new w(a,v)};var A=function(){return Math.floor(2147483648*Math.random()).toString(36)+Math.abs(Math.floor(2147483648*Math.random())^Date.now()).toString(36)};var B={},C=null;var D="function"===typeof Uint8Array;function E(a,b,c){return"object"===typeof a?D&&!Array.isArray(a)&&a instanceof Uint8Array?c(a):F(a,b,c):b(a)}function F(a,b,c){if(Array.isArray(a)){for(var d=Array(a.length),e=0;e<a.length;e++){var f=a[e];null!=f&&(d[e]=E(f,b,c))}Array.isArray(a)&&a.s&&G(d);return d}d={};for(e in a)Object.prototype.hasOwnProperty.call(a,e)&&(f=a[e],null!=f&&(d[e]=E(f,b,c)));return d}
+   function ea(a){return F(a,function(b){return"number"===typeof b?isFinite(b)?b:String(b):b},function(b){var c;void 0===c&&(c=0);if(!C){C={};for(var d="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789".split(""),e=["+/=","+/","-_=","-_.","-_"],f=0;5>f;f++){var h=d.concat(e[f].split(""));B[f]=h;for(var g=0;g<h.length;g++){var l=h[g];void 0===C[l]&&(C[l]=g)}}}c=B[c];d=Array(Math.floor(b.length/3));e=c[64]||"";for(f=h=0;h<b.length-2;h+=3){var y=b[h],z=b[h+1];l=b[h+2];g=c[y>>2];y=c[(y&3)<<
+   4|z>>4];z=c[(z&15)<<2|l>>6];l=c[l&63];d[f++]=""+g+y+z+l}g=0;l=e;switch(b.length-h){case 2:g=b[h+1],l=c[(g&15)<<2]||e;case 1:b=b[h],d[f]=""+c[b>>2]+c[(b&3)<<4|g>>4]+l+e}return d.join("")})}var fa={s:{value:!0,configurable:!0}},G=function(a){Array.isArray(a)&&!Object.isFrozen(a)&&Object.defineProperties(a,fa);return a};var H;var J=function(a,b,c){var d=H;H=null;a||(a=d);d=this.constructor.u;a||(a=d?[d]:[]);this.j=d?0:-1;this.h=null;this.g=a;a:{d=this.g.length;a=d-1;if(d&&(d=this.g[a],!(null===d||"object"!=typeof d||Array.isArray(d)||D&&d instanceof Uint8Array))){this.l=a-this.j;this.i=d;break a}void 0!==b&&-1<b?(this.l=Math.max(b,a+1-this.j),this.i=null):this.l=Number.MAX_VALUE}if(c)for(b=0;b<c.length;b++)a=c[b],a<this.l?(a+=this.j,(d=this.g[a])?G(d):this.g[a]=I):(d=this.l+this.j,this.g[d]||(this.i=this.g[d]={}),(d=this.i[a])?
+   G(d):this.i[a]=I)},I=Object.freeze(G([])),K=function(a,b){if(-1===b)return null;if(b<a.l){b+=a.j;var c=a.g[b];return c!==I?c:a.g[b]=G([])}if(a.i)return c=a.i[b],c!==I?c:a.i[b]=G([])},M=function(a,b){var c=L;if(-1===b)return null;a.h||(a.h={});if(!a.h[b]){var d=K(a,b);d&&(a.h[b]=new c(d))}return a.h[b]};J.prototype.toJSON=function(){var a=N(this,!1);return ea(a)};
+   var N=function(a,b){if(a.h)for(var c in a.h)if(Object.prototype.hasOwnProperty.call(a.h,c)){var d=a.h[c];if(Array.isArray(d))for(var e=0;e<d.length;e++)d[e]&&N(d[e],b);else d&&N(d,b)}return a.g},O=function(a,b){H=b=b?JSON.parse(b):null;a=new a(b);H=null;return a};J.prototype.toString=function(){return N(this,!1).toString()};var P=function(a){J.call(this,a)};q(P,J);function ha(a){var b,c=(a.ownerDocument&&a.ownerDocument.defaultView||window).document,d=null===(b=c.querySelector)||void 0===b?void 0:b.call(c,"script[nonce]");(b=d?d.nonce||d.getAttribute("nonce")||"":"")&&a.setAttribute("nonce",b)};var Q=function(a,b){b=String(b);"application/xhtml+xml"===a.contentType&&(b=b.toLowerCase());return a.createElement(b)},R=function(a){this.g=a||r.document||document};R.prototype.appendChild=function(a,b){a.appendChild(b)};var S=function(a,b,c,d,e,f){try{var h=a.g,g=Q(a.g,"SCRIPT");g.async=!0;g.src=b instanceof w&&b.constructor===w?b.g:"type_error:TrustedResourceUrl";ha(g);h.head.appendChild(g);g.addEventListener("load",function(){e();d&&h.head.removeChild(g)});g.addEventListener("error",function(){0<c?S(a,b,c-1,d,e,f):(d&&h.head.removeChild(g),f())})}catch(l){f()}};var ia=r.atob("aHR0cHM6Ly93d3cuZ3N0YXRpYy5jb20vaW1hZ2VzL2ljb25zL21hdGVyaWFsL3N5c3RlbS8xeC93YXJuaW5nX2FtYmVyXzI0ZHAucG5n"),ja=r.atob("WW91IGFyZSBzZWVpbmcgdGhpcyBtZXNzYWdlIGJlY2F1c2UgYWQgb3Igc2NyaXB0IGJsb2NraW5nIHNvZnR3YXJlIGlzIGludGVyZmVyaW5nIHdpdGggdGhpcyBwYWdlLg=="),ka=r.atob("RGlzYWJsZSBhbnkgYWQgb3Igc2NyaXB0IGJsb2NraW5nIHNvZnR3YXJlLCB0aGVuIHJlbG9hZCB0aGlzIHBhZ2Uu"),la=function(a,b,c){this.h=a;this.j=new R(this.h);this.g=null;this.i=[];this.l=!1;this.o=b;this.m=c},V=function(a){if(a.h.body&&!a.l){var b=
+   function(){T(a);r.setTimeout(function(){return U(a,3)},50)};S(a.j,a.o,2,!0,function(){r[a.m]||b()},b);a.l=!0}},T=function(a){for(var b=W(1,5),c=0;c<b;c++){var d=X(a);a.h.body.appendChild(d);a.i.push(d)}b=X(a);b.style.bottom="0";b.style.left="0";b.style.position="fixed";b.style.width=W(100,110).toString()+"%";b.style.zIndex=W(2147483544,2147483644).toString();b.style["background-color"]=ma(249,259,242,252,219,229);b.style["box-shadow"]="0 0 12px #888";b.style.color=ma(0,10,0,10,0,10);b.style.display=
+   "flex";b.style["justify-content"]="center";b.style["font-family"]="Roboto, Arial";c=X(a);c.style.width=W(80,85).toString()+"%";c.style.maxWidth=W(750,775).toString()+"px";c.style.margin="24px";c.style.display="flex";c.style["align-items"]="flex-start";c.style["justify-content"]="center";d=Q(a.j.g,"IMG");d.className=A();d.src=ia;d.style.height="24px";d.style.width="24px";d.style["padding-right"]="16px";var e=X(a),f=X(a);f.style["font-weight"]="bold";f.textContent=ja;var h=X(a);h.textContent=ka;Y(a,
+   e,f);Y(a,e,h);Y(a,c,d);Y(a,c,e);Y(a,b,c);a.g=b;a.h.body.appendChild(a.g);b=W(1,5);for(c=0;c<b;c++)d=X(a),a.h.body.appendChild(d),a.i.push(d)},Y=function(a,b,c){for(var d=W(1,5),e=0;e<d;e++){var f=X(a);b.appendChild(f)}b.appendChild(c);c=W(1,5);for(d=0;d<c;d++)e=X(a),b.appendChild(e)},W=function(a,b){return Math.floor(a+Math.random()*(b-a))},ma=function(a,b,c,d,e,f){return"rgb("+W(Math.max(a,0),Math.min(b,255)).toString()+","+W(Math.max(c,0),Math.min(d,255)).toString()+","+W(Math.max(e,0),Math.min(f,
+   255)).toString()+")"},X=function(a){a=Q(a.j.g,"DIV");a.className=A();return a},U=function(a,b){0>=b||null!=a.g&&0!=a.g.offsetHeight&&0!=a.g.offsetWidth||(na(a),T(a),r.setTimeout(function(){return U(a,b-1)},50))},na=function(a){var b=a.i;var c="undefined"!=typeof Symbol&&Symbol.iterator&&b[Symbol.iterator];b=c?c.call(b):{next:aa(b)};for(c=b.next();!c.done;c=b.next())(c=c.value)&&c.parentNode&&c.parentNode.removeChild(c);a.i=[];(b=a.g)&&b.parentNode&&b.parentNode.removeChild(b);a.g=null};var pa=function(a,b,c,d,e){var f=oa(c),h=function(l){l.appendChild(f);r.setTimeout(function(){f?(0!==f.offsetHeight&&0!==f.offsetWidth?b():a(),f.parentNode&&f.parentNode.removeChild(f)):a()},d)},g=function(l){document.body?h(document.body):0<l?r.setTimeout(function(){g(l-1)},e):b()};g(3)},oa=function(a){var b=document.createElement("div");b.className=a;b.style.width="1px";b.style.height="1px";b.style.position="absolute";b.style.left="-10000px";b.style.top="-10000px";b.style.zIndex="-10000";return b};var L=function(a){J.call(this,a)};q(L,J);var qa=function(a){J.call(this,a)};q(qa,J);var ra=function(a,b){this.l=a;this.m=new R(a.document);this.g=b;this.i=K(this.g,1);b=M(this.g,2);this.o=x(K(b,4)||"");this.h=!1;b=M(this.g,13);b=x(K(b,4)||"");this.j=new la(a.document,b,K(this.g,12))};ra.prototype.start=function(){sa(this)};
+   var sa=function(a){ta(a);S(a.m,a.o,3,!1,function(){a:{var b=a.i;var c=r.btoa(b);if(c=r[c]){try{var d=O(P,r.atob(c))}catch(e){b=!1;break a}b=b===K(d,1)}else b=!1}b?Z(a,K(a.g,14)):(Z(a,K(a.g,8)),V(a.j))},function(){pa(function(){Z(a,K(a.g,7));V(a.j)},function(){return Z(a,K(a.g,6))},K(a.g,9),K(a.g,10),K(a.g,11))})},Z=function(a,b){a.h||(a.h=!0,a=new a.l.XMLHttpRequest,a.open("GET",b,!0),a.send())},ta=function(a){var b=r.btoa(a.i);a.l[b]&&Z(a,K(a.g,5))};(function(a,b){r[a]=function(c){for(var d=[],e=0;e<arguments.length;++e)d[e-0]=arguments[e];r[a]=da;b.apply(null,d)}})("__h82AlnkH6D91__",function(a){"function"===typeof window.atob&&(new ra(window,O(qa,window.atob(a)))).start()});}).call(this);
+   window.__h82AlnkH6D91__("WyJwdWItNjk2MDk0NzQwOTY2MDI3MCIsW251bGwsbnVsbCxudWxsLCJodHRwczovL2Z1bmRpbmdjaG9pY2VzbWVzc2FnZXMuZ29vZ2xlLmNvbS9iL3B1Yi02OTYwOTQ3NDA5NjYwMjcwIl0sbnVsbCxudWxsLCJodHRwczovL2Z1bmRpbmdjaG9pY2VzbWVzc2FnZXMuZ29vZ2xlLmNvbS9lbC9BR1NLV3hWWkh4UHVLbUVuYUVHcDZmcldNVTVHZloyVUxJZW8zcHZhaV9wUVJ5a2M4dmlkZlVwMENZeVJQZEQxdExOQzRkOUN6cEQxS1hFZml1cnFJZXFIOVVsc1R3XHUwMDNkXHUwMDNkP3RlXHUwMDNkVE9LRU5fRVhQT1NFRCIsImh0dHBzOi8vZnVuZGluZ2Nob2ljZXNtZXNzYWdlcy5nb29nbGUuY29tL2VsL0FHU0tXeFhUNmRjRFppendkR2FaMmQ2dHBOMEF3TWowNERwVWVBaUd4Y1lsNXR1UWZFdmhDSTZmaWRxcEN3RXNQeGF1eWJUc004eFlhVWFLSWJENnNWdVIyNXIwT0FcdTAwM2RcdTAwM2Q/YWJcdTAwM2QxXHUwMDI2c2JmXHUwMDNkMSIsImh0dHBzOi8vZnVuZGluZ2Nob2ljZXNtZXNzYWdlcy5nb29nbGUuY29tL2VsL0FHU0tXeFVFeld6ZVhfYjlBSnJsR05ab2N0MG1UVHBKZFUxQVo1b2piaVNXMXc4TjNJdG93TndOZ2YtNzcwOVNEQUlrSWlUbW5UU2hvVW5DYml0QmVYVTM4Z3M3c2dcdTAwM2RcdTAwM2Q/YWJcdTAwM2QyXHUwMDI2c2JmXHUwMDNkMSIsImh0dHBzOi8vZnVuZGluZ2Nob2ljZXNtZXNzYWdlcy5nb29nbGUuY29tL2VsL0FHU0tXeFVWdXc5Q2tNRzNoX3p2WGJHcHlLdU95cE4weWVabEVVSmVsbFBnR2F4Y3NockhWdklpSmlPMzZKM3JhRlhDSl9fdnp2U0ZuRFNXS3dPUXl5enpLWG5zc0FcdTAwM2RcdTAwM2Q/c2JmXHUwMDNkMiIsImRpdi1ncHQtYWQiLDIwLDEwMCwiY0hWaUxUWTVOakE1TkRjME1EazJOakF5TnpBXHUwMDNkIixbbnVsbCxudWxsLG51bGwsImh0dHBzOi8vd3d3LmdzdGF0aWMuY29tLzBlbW4vZi9wL3B1Yi02OTYwOTQ3NDA5NjYwMjcwLmpzP3VzcXBcdTAwM2RDQXciXSwiaHR0cHM6Ly9mdW5kaW5nY2hvaWNlc21lc3NhZ2VzLmdvb2dsZS5jb20vZWwvQUdTS1d4V0M5M05iUXBSTC12eTBWbXd3TjBwVllQTDE5eDJLYWJfQkFZYjVucWlRM0VZTTJ0ZXRQMHJxRzE5ZHF5X3NfZjh6VmhPc0ZIWExmeVJGUnJJTEhSak5aZ1x1MDAzZFx1MDAzZCJd");</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-24X8H1LT7N"></script>
+  <script>
+    window.dataLayer = window.dataLayer || []
+    function gtag(){dataLayer.push(arguments)}
+    gtag('js', new Date())
+    gtag('config', 'G-24X8H1LT7N')
+  </script>
+</head>
+
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="../icon.png" alt="Sheet Tools icon" class="brand-icon" />
+        <span>Sheet Tools</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html#features" class="nav-link">Features</a>
+        <a href="index.html#dual-action" class="nav-link">Single / Double Click</a>
+        <a href="guide.html" class="nav-link active">User Guide</a>
+        <a href="privacy.html" class="nav-link">Privacy Policy</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="privacy.html" class="btn btn-secondary btn-sm">Privacy Policy</a>
+      </div>
+      <button type="button" class="mobile-menu-btn" aria-label="Open menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main>
+    <header class="article-hero">
+      <div class="container">
+        <div class="article-hero-inner">
+          <h1 class="article-title">Sheet Tools User Guide</h1>
+        </div>
+      </div>
+    </header>
+    <div class="article-shell">
+      <article class="article-prose">
+        <p>
+          <strong>Sheet Tools</strong> brings
+          these common, repetitive tasks to your browser’s right sidebar. Most buttons work the same way: <strong>Copy
+            the content, click a button, then paste it back</strong>.
+        </p>
+        <h2 id="quick-start">1. Getting Started</h2>
+        <p>
+          After installation, open any Google spreadsheet and click the <strong>Sheet Tools</strong> icon in Chrome’s
+          extensions menu at the top right. The panel opens on the right without covering your spreadsheet.
+        </p>
+        <figure class="article-figure">
+          <div class="fig-canvas">
+            <div class="fig-browser">
+              <div class="fig-browser-bar">
+                <div class="window-dots" aria-hidden="true">
+                  <span class="window-dot red"></span>
+                  <span class="window-dot yellow"></span>
+                  <span class="window-dot green"></span>
+                </div>
+                <div class="fig-url">docs.google.com/spreadsheets/d/…</div>
+                <div class="fig-ext-icon">
+                  <img src="../icon.png" alt="" />
+                  Click here to open
+                </div>
+              </div>
+              <div class="fig-browser-body">
+                <div class="fig-sheet-skeleton" aria-hidden="true">
+                  <div class="fig-skel-cell head"></div>
+                  <div class="fig-skel-cell head"></div>
+                  <div class="fig-skel-cell head"></div>
+                  <div class="fig-skel-cell head"></div>
+                  <div class="fig-skel-cell"></div>
+                  <div class="fig-skel-cell"></div>
+                  <div class="fig-skel-cell"></div>
+                  <div class="fig-skel-cell"></div>
+                  <div class="fig-skel-cell"></div>
+                  <div class="fig-skel-cell"></div>
+                  <div class="fig-skel-cell"></div>
+                  <div class="fig-skel-cell"></div>
+                  <div class="fig-skel-cell"></div>
+                  <div class="fig-skel-cell"></div>
+                  <div class="fig-skel-cell"></div>
+                  <div class="fig-skel-cell"></div>
+                  <div class="fig-skel-cell"></div>
+                  <div class="fig-skel-cell"></div>
+                  <div class="fig-skel-cell"></div>
+                  <div class="fig-skel-cell"></div>
+                </div>
+                <div class="fig-sidepanel-preview">
+                  <!-- <div class="fig-sp-label">
+                    <span>Sheet Tools Sidebar</span>
+                    <span>Pinned</span>
+                  </div> -->
+                  <div class="fig-sp-grid">
+                    <div class="fig-sp-chip sim-green">Open Sheet</div>
+                    <div class="fig-sp-chip sim-green">Get Sheet ID</div>
+                    <div class="fig-sp-chip sim-purple">Repeat Rows</div>
+                    <div class="fig-sp-chip sim-purple">Repeat Columns</div>
+                    <div class="fig-sp-chip sim-orange">Deduplicate</div>
+                    <div class="fig-sp-chip sim-orange">Wildcards</div>
+                  </div>
+                  <div class="fig-sp-box">Quick Sheet Switch</div>
+                  <div class="fig-sp-box" style="height:34px;">Focus · Toggle Color</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </figure>
+        <div class="article-callout">
+          <strong>Using the clipboard for the first time</strong>
+          The first time you click a button that reads the clipboard, Chrome may ask for permission. Click
+          <strong>Allow</strong>. After processing, a green notification appears at the lower left when the result is
+          copied. You can then paste with Ctrl + V /
+          Command + V).
+        </div>
+        <h2 id="overview">2. Panel Layout and Click Modes</h2>
+        <p>
+          The panel is divided into five sections. Six frequently used buttons support two actions.
+          <strong>Single-click</strong> for the most common action and <strong>double-click</strong> for the other.
+        </p>
+        <figure class="article-figure">
+          <div class="fig-canvas">
+            <div class="fig-anatomy">
+              <div class="fig-panel-mock">
+                <div class="fig-zone">
+                  <span class="fig-zone-num">1</span>
+                  <div class="fig-sp-grid" style="gap:6px;">
+                    <div class="fig-sp-chip sim-green" style="height:24px;">Open Sheet</div>
+                    <div class="fig-sp-chip sim-green" style="height:24px;">Get Sheet ID</div>
+                    <div class="fig-sp-chip sim-purple" style="height:24px;">Repeat Rows</div>
+                    <div class="fig-sp-chip sim-purple" style="height:24px;">Repeat Columns</div>
+                    <div class="fig-sp-chip sim-orange" style="height:24px;">Deduplicate</div>
+                    <div class="fig-sp-chip sim-orange" style="height:24px;">Wildcards</div>
+                    <div class="fig-sp-chip sim-blue" style="height:24px;">Split Formula</div>
+                    <div class="fig-sp-chip sim-green" style="height:24px;">Copy Names</div>
+                    <div class="fig-sp-chip sim-red" style="height:24px;">Ref Convert</div>
+                    <div class="fig-sp-chip sim-cyan" style="height:24px;">Authorize</div>
+                  </div>
+                </div>
+                <div class="fig-zone">
+                  <span class="fig-zone-num">2</span>
+                  <div class="fig-sp-chip sim-red" style="height:26px;justify-content:flex-start;padding-left:10px;">
+                    Quick Sheet Switch (expandable)</div>
+                </div>
+                <div class="fig-zone">
+                  <span class="fig-zone-num">3</span>
+                  <div class="fig-sp-box"
+                    style="height:56px;border-style:solid;border-color:rgba(17,24,19,0.12);text-align: center;">
+                    Multiline text input<br>(for replacement and formula formatting)</div>
+                </div>
+                <div class="fig-zone">
+                  <span class="fig-zone-num">4</span>
+                  <div style="display:flex;gap:6px;margin-bottom:6px;">
+                    <div
+                      style="flex:1;height:22px;background:#f4f6f4;border-radius:5px;font-size:0.65rem;color:#76827a;display:flex;align-items:center;padding-left:6px;">
+                      Original / Replacement text</div>
+                    <div class="fig-sp-chip sim-orange" style="width:48px;height:22px;">Replace</div>
+                  </div>
+                  <div class="fig-sp-chip sim-purple" style="height:24px;">Format Formula</div>
+                </div>
+                <div class="fig-zone">
+                  <span class="fig-zone-num">5</span>
+                  <div
+                    style="display:flex;align-items:center;justify-content:space-between;font-size:0.72rem;font-weight:600;color:#4a554e;padding:0 4px;">
+                    <span>Focus</span>
+                    <span style="color:#3b82f6;">● #3b82f6 ▾</span>
+                  </div>
+                </div>
+              </div>
+              <div class="fig-legend">
+                <div class="fig-legend-item">
+                  <span class="fig-legend-badge">1</span>
+                  <div>
+                    <h4>Quick Actions</h4>
+                    <p>Contains 12 common actions. Most read the clipboard and automatically copy the result after
+                      processing. Colors indicate action categories.</p>
+                  </div>
+                </div>
+                <div class="fig-legend-item">
+                  <span class="fig-legend-badge">2</span>
+                  <div>
+                    <h4>Quick Sheet Navigation</h4>
+                    <p>Expand the list to search by keyword, identify tab colors, and filter out hidden sheets.</p>
+                  </div>
+                </div>
+                <div class="fig-legend-item">
+                  <span class="fig-legend-badge">3</span>
+                  <div>
+                    <h4>Text Editor</h4>
+                    <p>Paste long text or complex formulas here for text replacement or formatting.</p>
+                  </div>
+                </div>
+                <div class="fig-legend-item">
+                  <span class="fig-legend-badge">4</span>
+                  <div>
+                    <h4>Replacement and Formula Formatting</h4>
+                    <p>Enter the original and replacement text, then click “Replace.” Click “Format Formula” to indent a
+                      formula automatically.</p>
+                  </div>
+                </div>
+                <div class="fig-legend-item">
+                  <span class="fig-legend-badge">5</span>
+                  <div>
+                    <h4>Focus Settings</h4>
+                    <p>Toggle crosshair highlighting for the entire row and column. Choose from eight preset colors.
+                      Settings are saved locally in your browser.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </figure>
+        <h2 id="nav-tools">3. Spreadsheet and Sheet Navigation</h2>
+        <h3 id="open-sheet">3.1 Open Sheet</h3>
+        <p>
+          If someone sends you just a spreadsheet ID, or you copy a quoted ID from a formula, click “<strong>Open
+            Sheet</strong>.” The extension removes extra characters, opens a URL directly, or builds a
+          Google Sheets URL from the ID and opens it in a new tab.
+        </p>
+        <h3 id="parse-sheet-id">3.2 Get Sheet ID</h3>
+        <p>
+          Copy one or more Google Sheets links or <code>IMPORTRANGE</code> formulas, then click “<strong>Get Sheet
+            ID</strong>.”
+        </p>
+        <ul>
+          <li><strong>Single click:</strong> Extract only the IDs, preserving one result per input line.</li>
+          <li><strong>Double click:</strong> Extract the IDs and wrap each one in double quotes <code>"..."</code>, for
+            use in formulas.</li>
+        </ul>
+        <div class="article-example">
+          <div class="article-example-pane">
+            <div class="article-example-label">Clipboard Input Example</div>
+            <pre>https://docs.google.com/spreadsheets/d/1AbCdEf123/edit#gid=0
+=IMPORTRANGE("9XyZwVu789","Summary!A1")</pre>
+          </div>
+          <div class="article-example-pane after">
+            <div class="article-example-label">Automatically Copied Result</div>
+            <pre>Single click:
+1AbCdEf123
+9XyZwVu789
+
+Double click:
+"1AbCdEf123"
+"9XyZwVu789"</pre>
+          </div>
+        </div>
+        <h3 id="copy-sheet-name">3.3 Copy Names</h3>
+        <p>
+          Click “<strong>Copy Names</strong>” to copy the names of <strong>all tabs</strong> in the current spreadsheet,
+          one per line.
+        </p>
+        <h3 id="quick-switch">3.4 Quick Sheet Switch</h3>
+        <p>
+          When a spreadsheet has many tabs, finding them by scrolling along the bottom can be difficult. Expand
+          “<strong>Quick Sheet Switch</strong>” to see all sheets in a vertical list. The <strong>colored dots</strong>
+          match the original tab colors. Click a name to jump to that sheet.
+        </p>
+        <figure class="article-figure">
+          <div class="fig-canvas">
+            <div class="fig-switcher">
+              <div class="fig-switcher-head">
+                <span>Quick Sheet Switch</span>
+                <span style="font-size:0.74rem;font-weight:500;">Click a name to jump</span>
+              </div>
+              <div class="fig-switcher-body">
+                <div class="fig-switcher-search">
+                  <div class="fig-fake-input" style="display:flex;align-items:center;gap:6px;">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;opacity:0.65;">
+                      <circle cx="11" cy="11" r="8" />
+                      <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                    </svg>
+                    <span>Sales (paste 'Sales Overview'!A1:C10 to search)</span>
+                  </div>
+                  <div
+                    style="display:flex;align-items:center;gap:5px;font-size:0.72rem;color:#76827a;white-space:nowrap;">
+                    Filter hidden
+                    <span
+                      style="width:28px;height:16px;border-radius:999px;background:#16794f;display:inline-flex;align-items:center;justify-content:flex-end;padding:2px;">
+                      <span style="width:12px;height:12px;border-radius:50%;background:#fff;"></span>
+                    </span>
+                  </div>
+                </div>
+                <div class="fig-sheet-row highlight">
+                  <span class="fig-sheet-row-left"><span class="color-dot-sm" style="background:#22c55e;"></span>Sales
+                    Overview</span>
+                  <span style="font-size:0.72rem;">Current sheet</span>
+                </div>
+                <div class="fig-sheet-row">
+                  <span class="fig-sheet-row-left"><span class="color-dot-sm" style="background:#3b82f6;"></span>East
+                    China Sales</span>
+                  <span style="font-size:0.72rem;color:#9aa59d;">Click to jump</span>
+                </div>
+                <div class="fig-sheet-row">
+                  <span class="fig-sheet-row-left"><span class="color-dot-sm" style="background:#f97316;"></span>South
+                    China Sales</span>
+                  <span style="font-size:0.72rem;color:#9aa59d;">Click to jump</span>
+                </div>
+                <div class="fig-sheet-row muted">
+                  <span class="fig-sheet-row-left"><span class="color-dot-sm" style="background:#c3cac5;"></span>2024
+                    Sales Archive (visible when the filter is off)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </figure>
+
+        <h3 id="authorize-sheet">3.5 Authorize</h3>
+        <p>
+          When using <code>IMPORTRANGE</code> with many external spreadsheets, opening each one to click “Allow access”
+          takes time. Use “<strong>Authorize</strong>” to handle them in batches.
+        </p>
+        <p>Open a spreadsheet, click “Authorize,” and enter the links or IDs to authorize. You can enter multiple items
+          at once. The extension sends authorization requests in batches and displays the results in the lower left.</p>
+        <div class="article-callout note">
+          <strong>Important</strong>
+          Your signed-in Google account must already have access to the source spreadsheets. An authorization failure
+          usually means the account lacks viewing permission or the pasted link is incomplete.
+        </div>
+        <h2 id="data-tools">4. Bulk Clipboard Processing</h2>
+        <h3 id="row-col-repeat">4.1 Repeat Rows and Columns</h3>
+        <p>
+          When arranging data, you may need to repeat rows or columns or insert blank ones between them. Copy the source
+          content, single- or double-click the button, and enter a number in the dialog. The result is copied to the
+          clipboard.
+        </p>
+        <figure class="article-figure">
+          <div class="fig-canvas">
+            <div class="fig-mini-grids">
+              <div class="fig-mini-grid-card">
+                <div class="fig-mini-grid-title">Original content (N = 2)</div>
+                <div class="fig-mini-cell a">East China</div>
+                <div class="fig-mini-cell b">South China</div>
+              </div>
+              <div class="fig-mini-grid-card">
+                <div class="fig-mini-grid-title">Single click “Repeat Rows” · Repeat consecutively</div>
+                <div class="fig-mini-cell a">East China</div>
+                <div class="fig-mini-cell a">East China</div>
+                <div class="fig-mini-cell b">South China</div>
+                <div class="fig-mini-cell b">South China</div>
+              </div>
+              <div class="fig-mini-grid-card">
+                <div class="fig-mini-grid-title">Double click “Repeat Rows” · Insert blank rows</div>
+                <div class="fig-mini-cell a">East China</div>
+                <div class="fig-mini-cell empty">(Blank row)</div>
+                <div class="fig-mini-cell empty">(Blank row)</div>
+                <div class="fig-mini-cell b">South China</div>
+              </div>
+            </div>
+          </div>
+        </figure>
+        <h3 id="remove-duplicates">4.2 Deduplicate</h3>
+        <p>
+          Copy a column or row and click “<strong>Deduplicate</strong>” to remove repeated values and extra blank
+          entries while keeping the order of first appearance.
+        </p>
+        <ul>
+          <li><strong>Single click:</strong> Deduplicate a vertical list by row.</li>
+          <li><strong>Double click:</strong> Deduplicate a horizontal row of cells by column.</li>
+        </ul>
+        <h3 id="set-wildcard">4.3 Wildcards</h3>
+        <p>
+          For filtering or conditional aggregation, you may need to surround keywords with asterisks <code>*</code> for
+          partial matching. Copy a range of cells (including multiple rows and columns).
+        </p>
+        <ul>
+          <li><strong>Single click:</strong> Add <code>*</code> to both ends of each nonempty cell (for example,
+            <code>Flagship</code> becomes <code>*Flagship*</code>).
+          </li>
+          <li><strong>Double click:</strong> Remove leading and trailing <code>*</code> characters to restore the
+            original text.</li>
+        </ul>
+        <p>
+          Blank cells are skipped, so the original row and column alignment is preserved when you paste.
+        </p>
+        <h3 id="replace-content">4.4 Replace Text</h3>
+        <p>
+          Paste the text into the large box in the sidebar. Enter the original and replacement text in the two fields
+          below (plain text and pattern matching are supported), then click “<strong>Replace</strong>” on the right.
+        </p>
+        <ul>
+          <li><strong>Single click:</strong> Replace across the entire text. A “Full text replacement” notification
+            appears and the result is copied automatically.</li>
+          <li><strong>Double click:</strong> Replace within each line independently. A “Line-by-line replacement”
+            notification appears and the result is copied automatically.</li>
+        </ul>
+        <h2 id="formula-tools">5. Formula Formatting and Reference Conversion</h2>
+        <h3 id="split-func">5.1 Split Formula</h3>
+        <p>
+          In Google Sheets, people often use braces <code>={ ... }</code>
+          to combine several formulas into one range. To inspect an individual formula, copy the array formula and click
+          “<strong>Split Formula</strong>.” The extension removes the outer braces and trailing commas or semicolons,
+          then adds an equals sign to each line.
+        </p>
+        <div class="article-example">
+          <div class="article-example-pane">
+            <div class="article-example-label">Before splitting (copy the array formula)</div>
+            <pre>={
+  IMPORTRANGE("Sheet A", "A:C");
+  IMPORTRANGE("Sheet B", "A:C");
+}</pre>
+          </div>
+          <div class="article-example-pane after">
+            <div class="article-example-label">After splitting (automatically copied)</div>
+            <pre>=IMPORTRANGE("Sheet A", "A:C")
+=IMPORTRANGE("Sheet B", "A:C")</pre>
+          </div>
+        </div>
+        <h3 id="reference-convert">5.2 Ref Convert</h3>
+        <p>
+          “<strong>Ref Convert</strong>” automatically detects and switches between regular cell references and
+          <code>INDIRECT</code> dynamic references. Copy the reference and click the button.
+        </p>
+        <ul>
+          <li>A regular reference such as <code>'Sales Report'!$A$1:$C$10</code> becomes
+            <code>INDIRECT("Sales Report!A1:C10")</code>.
+          </li>
+          <li>An <code>INDIRECT("...")</code> expression is converted back to a regular reference.</li>
+        </ul>
+        <h3 id="formula-format">5.3 Format Formula</h3>
+        <p>
+          Paste a deeply nested, single-line formula into the large text box, then click “<strong>Format
+            Formula</strong>” below it. The extension adds line breaks and indentation and copies the result to your
+          clipboard for easier inspection.
+        </p>
+        <div class="article-example">
+          <div class="article-example-pane">
+            <div class="article-example-label">Before formatting (single-line formula)</div>
+            <pre>=IF(AND(B2>1000,C2="Verified"),SUMIFS(D:D,A:A,A2)*0.95,D2)</pre>
+          </div>
+          <div class="article-example-pane after">
+            <div class="article-example-label">After formatting (automatically copied)</div>
+            <pre>=IF(
+    AND(
+        B2 > 1000,
+        C2 = "Verified"
+    ),
+    SUMIFS(
+        D:D,
+        A:A,
+        A2
+    ) * 0.95,
+    D2
+)</pre>
+          </div>
+        </div>
+        <h2 id="focus-cell">6. Focus</h2>
+        <p>
+          In a wide spreadsheet, it is easy to drift into the row above or below. Turn on “<strong>Focus</strong>” at
+          the bottom of the sidebar to highlight the selected cell’s <strong>entire row and column</strong> with a soft
+          translucent color.
+        </p>
+        <p>
+          The highlight follows clicks, dragged selections, arrow keys and scrolling without interfering with normal
+          clicking or typing.
+        </p>
+        <figure class="article-figure">
+          <div class="fig-canvas">
+            <div class="fig-focus-grid">
+              <table class="fig-focus-table" aria-label="Focus crosshair illustration">
+                <thead>
+                  <tr>
+                    <th style="width:44px;"></th>
+                    <th>A · Channel</th>
+                    <th>B · Orders</th>
+                    <th>C · Avg. Order Value</th>
+                    <th>D · Monthly Revenue</th>
+                    <th>E · Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th>2</th>
+                    <td>East China Flagship</td>
+                    <td>1,248</td>
+                    <td class="band">¥ 268</td>
+                    <td>¥ 334,464</td>
+                    <td>Verified</td>
+                  </tr>
+                  <tr>
+                    <th>3</th>
+                    <td class="band">South China Direct Store</td>
+                    <td class="band">964</td>
+                    <td class="target">¥ 245</td>
+                    <td class="band">¥ 236,180</td>
+                    <td class="band">Verified</td>
+                  </tr>
+                  <tr>
+                    <th>4</th>
+                    <td>Online Store</td>
+                    <td>2,180</td>
+                    <td class="band">¥ 189</td>
+                    <td>¥ 412,020</td>
+                    <td>Syncing</td>
+                  </tr>
+                  <tr>
+                    <th>5</th>
+                    <td>Enterprise Accounts</td>
+                    <td>86</td>
+                    <td class="band">¥ 4,820</td>
+                    <td>¥ 414,520</td>
+                    <td>Pending Authorization</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </figure>
+        <p>
+          Click the color button beside the toggle to open the palette and choose from eight soft colors. Your toggle
+          state and color preference are saved locally and applied when you next open Google Sheets.
+        </p>
+        <h2 id="tips">7. Frequently Asked Questions</h2>
+        <ol>
+          <li><strong>How do I know an action worked?</strong><br>A green notification appears at the lower left of the
+            sidebar after the result is copied. You can then paste it.</li>
+          <li><strong>Why is a newly created sheet missing from the switcher?</strong><br>Collapse and reopen the Quick
+            Sheet Switch, or switch to another browser tab and return to the spreadsheet. The list will refresh
+            automatically.</li>
+          <li><strong>Does the extension upload or save my spreadsheet content?</strong><br>No. Text processing, formula
+            formatting, sheet navigation and focus settings are handled locally in your browser. See the <a
+              href="privacy.html" class="inline-link">Sheet Tools Privacy Policy</a>.</li>
+        </ol>
+      </article>
+      <aside class="article-aside" aria-label="On This Page">
+        <div class="article-aside-title">On This Page</div>
+        <ul class="toc-list">
+          <li><a href="#quick-start" class="toc-link active">1. Getting Started</a></li>
+          <li><a href="#overview" class="toc-link">2. Panel Layout and Click Modes</a></li>
+          <li><a href="#nav-tools" class="toc-link">3. Spreadsheet and Sheet Navigation</a></li>
+          <li><a href="#open-sheet" class="toc-link sub">3.1 Open Sheet</a></li>
+          <li><a href="#parse-sheet-id" class="toc-link sub">3.2 Get Sheet ID</a></li>
+          <li><a href="#copy-sheet-name" class="toc-link sub">3.3 Copy Names</a></li>
+          <li><a href="#quick-switch" class="toc-link sub">3.4 Quick Sheet Switch</a></li>
+          <li><a href="#authorize-sheet" class="toc-link sub">3.5 Authorize</a></li>
+          <li><a href="#data-tools" class="toc-link">4. Bulk Clipboard Processing</a></li>
+          <li><a href="#row-col-repeat" class="toc-link sub">4.1 Repeat Rows and Columns</a></li>
+          <li><a href="#remove-duplicates" class="toc-link sub">4.2 Deduplicate</a></li>
+          <li><a href="#set-wildcard" class="toc-link sub">4.3 Wildcards</a></li>
+          <li><a href="#replace-content" class="toc-link sub">4.4 Replace Text</a></li>
+          <li><a href="#formula-tools" class="toc-link">5. Formula Formatting and References</a></li>
+          <li><a href="#split-func" class="toc-link sub">5.1 Split Formula</a></li>
+          <li><a href="#reference-convert" class="toc-link sub">5.2 Ref Convert</a></li>
+          <li><a href="#formula-format" class="toc-link sub">5.3 Format Formula</a></li>
+          <li><a href="#focus-cell" class="toc-link">6. Focus</a></li>
+          <li><a href="#tips" class="toc-link">7. Frequently Asked Questions</a></li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="social-links">
+      <a href="https://github.com/dev-coco" class="social-link" title="GitHub" rel="nofollow noreferrer"
+        target="_blank">
+        <img alt="Github" src="https://raz1ner.com/images/social/GitHub.png">
+      </a>
+      <a href="https://t.me/raz1ner" class="social-link" title="Telegram" rel="nofollow noreferrer" target="_blank">
+        <img alt="Telegram" src="https://raz1ner.com/images/social/Telegram.png">
+      </a>
+      <a href="https://www.youtube.com/channel/UCEgNinV_DEntuv5Dm8Z_JvA?sub_confirmation=1" class="social-link"
+        title="YouTube" rel="nofollow noreferrer" target="_blank">
+        <img alt="YouTube" src="https://raz1ner.com/images/social/YouTube.png">
+      </a>
+      <a href="https://raz1ner.com/atom.xml" class="social-link" title="RSS" target="_blank">
+        <img alt="RSS" src="https://raz1ner.com/images/social/RSS.png">
+      </a>
+      <a href="mailto:ruijingle@gmail.com" class="social-link" title="Email" target="_blank">
+        <img alt="Email" src="https://raz1ner.com/images/social/Gmail.png">
+      </a>
+    </div>
+    <div class="footer-info">
+      <div class="copyright-text">
+        <span>Copyright © 2020-2026 Raz1ner - All Rights Reserved.</span>
+        <span class="divider">|</span>
+        <a class="footer-link" href="https://raz1ner.com/atom.xml" target="_blank">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 11a9 9 0 0 1 9 9"></path>
+            <path d="M4 4a16 16 0 0 1 16 16"></path>
+            <circle cx="5" cy="19" r="1"></circle>
+          </svg>
+          Subscribe via RSS
+        </a>
+        <a class="footer-link" href="https://raz1ner.com/" target="_blank">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path
+              d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+            </path>
+          </svg>
+          Visit Website
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../app.js"></script>
+</body>
+
+</html>
